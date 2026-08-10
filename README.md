@@ -16,6 +16,11 @@ This fall I am taking solid-state devices, photonics, and EM fields as I work to
 ## Interests
 Photonic integrated circuits, semiconductor device characterization, optical systems, ML applied to hardware design and test
 
+## Projects
+
+**[Adaptive Malware Classification — ACTION Institute](https://github.com/klemmonsucsb/action-malware-research)**
+Undergraduate research at the NSF AI Institute at UCSB. Applied adaptive bandit algorithms to malware family classification using the MABEL dataset. Designed the severity-weighted cost structure adopted as the project's evaluation foundation.
+
 ## Skills
 **Languages:** Python, C++, MATLAB, scikit-learn, LightGBM, NumPy, Pandas
 
