@@ -18,7 +18,7 @@ Photonic integrated circuits, semiconductor device characterization, optical sys
 
 ## Projects
 
-**[Adaptive Malware Classification — ACTION Institute](https://github.com/klemmonsucsb/action-malware-research)**
+**[Adaptive Malware Classification — ACTION Institute](https://github.com/klemmonsucsb/action-malware-research)**  
 Undergraduate research at the NSF AI Institute at UCSB. Applied adaptive bandit algorithms to malware family classification using the MABEL dataset. Designed the severity-weighted cost structure adopted as the project's evaluation foundation.
 
 ## Skills
@@ -29,4 +29,4 @@ Undergraduate research at the NSF AI Institute at UCSB. Applied adaptive bandit 
 **Tools:** Git/GitHub, Jupyter, Basic Linux, SolidWorks
 
 ## Contact
-kyle.lemmons@yahoo.com | [LinkedIn](https://linkedin.com/in/kyle-lemmons-37499b314)
+kyle.lemmons@yahoo.com | [LinkedIn](https://linkedin.com/in/kyle-lemmons-37499b314) | [Research Repo](https://github.com/klemmonsucsb/action-malware-research)
