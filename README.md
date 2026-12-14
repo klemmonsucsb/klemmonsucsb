@@ -8,7 +8,7 @@ Junior pursuing a B.S. in Electrical Engineering with a focus on photonics and s
 
 This past summer I did undergraduate research at the ACTION Institute (NSF AI Institute) at UCSB, advised by Prof. João Hespanha. The project was about malware classification when the data changes over time. My part:
 
-- Designed the severity categories and the asymmetric cost table the experiments used to score mistakes (with help from Claude)
+- Designed the severity categories and the asymmetric cost table the experiments used to score mistakes (Claude-assisted)
 - Trained LightGBM classifiers on the MABEL dataset and set up a chronological train/test split
 - Added D-LinUCB to the lab's Boltzmann Learning code and fixed a modeling bug (one shared 729-dimension bandit replaced with 243 separate ones)
 
